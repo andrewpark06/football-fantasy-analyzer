@@ -1,17 +1,16 @@
-# 🏈 Fantasy Football Trade Analyzer
+# fantasy football analyzer
 
-Analyze fantasy football trades using live player stats pulled directly from ESPN's Fantasy API. Get instant **fair/unfavorable/favorable** verdicts based on average points, projected points, and injury status.
+to avoid your league's worst punishments, this project analyzes fantasy football trades using live player stats pulled directly from ESPN's Fantasy API.
 
 ---
 
-## Features
-
-- 📊 Pulls live player data from ESPN Fantasy Football API
-- 🧮 Calculates composite **trade value scores** per player
-- ⚖️ Compares two trade packages and delivers a clear verdict
-- 🤕 Accounts for injury status (Questionable, Doubtful, Out)
-- 🔒 Supports both **public** and **private** ESPN leagues (via cookie auth)
-- 🖥️ Offline demo mode with sample player data
+# Features
+pulls live player data from ESPN Fantasy Football API
+calculates composite **trade value scores** per player
+compares two trade packages and delivers a clear verdict
+accounts for injury status (Questionable, Doubtful, Out)
+supports both **public** and **private** ESPN leagues (via cookie auth)
+offline demo mode with sample player data
 
 ---
 
